@@ -1,0 +1,5 @@
+check,rate,pr_auc
+Label exceeds_410,0.17,0.621
+Label exceeds_320,0.21,0.626
+"New river basins and year, all inputs",0.17,0.609
+"New river basins and year, turbidity only",0.17,0.6

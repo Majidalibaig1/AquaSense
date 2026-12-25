@@ -1,0 +1,85 @@
+{
+  "final": {
+    "feature_set": "turbidity",
+    "inputs": [
+      "temperature_c",
+      "ph",
+      "dissolved_oxygen_mgl",
+      "conductance_uscm",
+      "season_sin",
+      "season_cos",
+      "turbidity_ntu"
+    ],
+    "model": "LogisticRegression(max_iter=1000)",
+    "threshold": 0.1207,
+    "development_rows": 6748,
+    "held_out_development": {
+      "recall": 0.8,
+      "precision": 0.3521,
+      "specificity": 0.6976,
+      "f1": 0.489,
+      "f2": 0.6377,
+      "accuracy": 0.715,
+      "alert_share": 0.3872,
+      "tp": 920.0,
+      "fp": 1693.0,
+      "fn": 230.0,
+      "tn": 3905.0
+    }
+  },
+  "turbidity_only": {
+    "feature_set": "turbidity",
+    "inputs": [
+      "temperature_c",
+      "ph",
+      "dissolved_oxygen_mgl",
+      "conductance_uscm",
+      "season_sin",
+      "season_cos",
+      "turbidity_ntu"
+    ],
+    "model": "LogisticRegression()",
+    "threshold": 0.113,
+    "development_rows": 6748,
+    "held_out_development": {
+      "recall": 0.8,
+      "precision": 0.3051,
+      "specificity": 0.6258,
+      "f1": 0.4418,
+      "f2": 0.6041,
+      "accuracy": 0.6555,
+      "alert_share": 0.4468,
+      "tp": 920.0,
+      "fp": 2095.0,
+      "fn": 230.0,
+      "tn": 3503.0
+    }
+  },
+  "core": {
+    "feature_set": "core",
+    "inputs": [
+      "temperature_c",
+      "ph",
+      "dissolved_oxygen_mgl",
+      "conductance_uscm",
+      "season_sin",
+      "season_cos"
+    ],
+    "model": "RandomForestClassifier(max_features=1, min_samples_leaf=21, n_estimators=300,\n                       random_state=42)",
+    "threshold": 0.1333,
+    "development_rows": 16537,
+    "held_out_development": {
+      "recall": 0.8003,
+      "precision": 0.2312,
+      "specificity": 0.4272,
+      "f1": 0.3588,
+      "f2": 0.5363,
+      "accuracy": 0.4933,
+      "alert_share": 0.613,
+      "tp": 2344.0,
+      "fp": 7794.0,
+      "fn": 585.0,
+      "tn": 5814.0
+    }
+  }
+}

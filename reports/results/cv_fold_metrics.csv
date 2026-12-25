@@ -1,0 +1,349 @@
+features,model,variant,fold,pr_auc,roc_auc
+core,Class share only,baseline,1,0.14777,0.5
+core,Class share only,baseline,2,0.15964,0.5
+core,Class share only,baseline,3,0.17066,0.5
+core,Class share only,baseline,4,0.20604,0.5
+core,Class share only,baseline,5,0.1974,0.5
+core,Class share only,baseline,6,0.18521,0.5
+core,Class share only,baseline,7,0.15274,0.5
+core,Class share only,baseline,8,0.16643,0.5
+core,Class share only,baseline,9,0.17301,0.5
+core,Class share only,baseline,10,0.1974,0.5
+core,Class share only,baseline,11,0.18236,0.5
+core,Class share only,baseline,12,0.18061,0.5
+core,Season only,baseline,1,0.21933,0.6083
+core,Season only,baseline,2,0.2364,0.63549
+core,Season only,baseline,3,0.21652,0.6041
+core,Season only,baseline,4,0.27267,0.59995
+core,Season only,baseline,5,0.23397,0.55738
+core,Season only,baseline,6,0.22623,0.57797
+core,Season only,baseline,7,0.1507,0.49983
+core,Season only,baseline,8,0.20112,0.56006
+core,Season only,baseline,9,0.18249,0.5222
+core,Season only,baseline,10,0.20123,0.5062
+core,Season only,baseline,11,0.19901,0.53929
+core,Season only,baseline,12,0.18443,0.52607
+core,Logistic regression,default,1,0.19967,0.62968
+core,Logistic regression,default,2,0.22508,0.63021
+core,Logistic regression,default,3,0.19412,0.58205
+core,Logistic regression,default,4,0.27635,0.63549
+core,Logistic regression,default,5,0.27387,0.6409
+core,Logistic regression,default,6,0.23037,0.61818
+core,Logistic regression,default,7,0.19454,0.58591
+core,Logistic regression,default,8,0.21661,0.5969
+core,Logistic regression,default,9,0.22786,0.60082
+core,Logistic regression,default,10,0.20223,0.53027
+core,Logistic regression,default,11,0.22688,0.56436
+core,Logistic regression,default,12,0.22079,0.57703
+core,Decision tree,default,1,0.14877,0.50382
+core,Decision tree,default,2,0.16739,0.52341
+core,Decision tree,default,3,0.17379,0.51005
+core,Decision tree,default,4,0.20999,0.51108
+core,Decision tree,default,5,0.20934,0.52977
+core,Decision tree,default,6,0.19785,0.53188
+core,Decision tree,default,7,0.16414,0.53378
+core,Decision tree,default,8,0.1877,0.55418
+core,Decision tree,default,9,0.19855,0.56018
+core,Decision tree,default,10,0.20377,0.51755
+core,Decision tree,default,11,0.19288,0.52893
+core,Decision tree,default,12,0.18536,0.51426
+core,Random forest,default,1,0.19416,0.62352
+core,Random forest,default,2,0.23072,0.63122
+core,Random forest,default,3,0.21724,0.587
+core,Random forest,default,4,0.25928,0.59295
+core,Random forest,default,5,0.26044,0.6094
+core,Random forest,default,6,0.22806,0.60238
+core,Random forest,default,7,0.24964,0.66784
+core,Random forest,default,8,0.2637,0.63309
+core,Random forest,default,9,0.28181,0.67372
+core,Random forest,default,10,0.30211,0.65794
+core,Random forest,default,11,0.24928,0.63293
+core,Random forest,default,12,0.24839,0.64706
+core,SVM,default,1,0.18761,0.57615
+core,SVM,default,2,0.24348,0.59641
+core,SVM,default,3,0.19335,0.54147
+core,SVM,default,4,0.25497,0.58809
+core,SVM,default,5,0.2681,0.6192
+core,SVM,default,6,0.21247,0.56356
+core,SVM,default,7,0.22876,0.63431
+core,SVM,default,8,0.20823,0.60121
+core,SVM,default,9,0.23076,0.60013
+core,SVM,default,10,0.25686,0.61533
+core,SVM,default,11,0.23407,0.60323
+core,SVM,default,12,0.23522,0.59222
+core,Gradient boosting,default,1,0.20997,0.61543
+core,Gradient boosting,default,2,0.24279,0.63287
+core,Gradient boosting,default,3,0.21971,0.58019
+core,Gradient boosting,default,4,0.26755,0.61817
+core,Gradient boosting,default,5,0.27957,0.6509
+core,Gradient boosting,default,6,0.23033,0.59722
+core,Gradient boosting,default,7,0.27226,0.69744
+core,Gradient boosting,default,8,0.24847,0.64318
+core,Gradient boosting,default,9,0.28769,0.68995
+core,Gradient boosting,default,10,0.33651,0.68006
+core,Gradient boosting,default,11,0.28314,0.66821
+core,Gradient boosting,default,12,0.27606,0.67725
+core,KNN,default,1,0.17889,0.58164
+core,KNN,default,2,0.20135,0.61069
+core,KNN,default,3,0.20733,0.57154
+core,KNN,default,4,0.25352,0.5795
+core,KNN,default,5,0.2605,0.60865
+core,KNN,default,6,0.23585,0.6084
+core,KNN,default,7,0.19009,0.59666
+core,KNN,default,8,0.22256,0.62217
+core,KNN,default,9,0.24226,0.6188
+core,KNN,default,10,0.28025,0.62492
+core,KNN,default,11,0.23162,0.59127
+core,KNN,default,12,0.23577,0.62107
+core,Logistic regression,tuned,1,0.19949,0.62985
+core,Logistic regression,tuned,2,0.22491,0.62933
+core,Logistic regression,tuned,3,0.19419,0.58253
+core,Logistic regression,tuned,4,0.27607,0.63544
+core,Logistic regression,tuned,5,0.2729,0.64126
+core,Logistic regression,tuned,6,0.2077,0.58738
+core,Logistic regression,tuned,7,0.19374,0.58134
+core,Logistic regression,tuned,8,0.21645,0.59682
+core,Logistic regression,tuned,9,0.2238,0.59105
+core,Logistic regression,tuned,10,0.20236,0.53057
+core,Logistic regression,tuned,11,0.22675,0.56442
+core,Logistic regression,tuned,12,0.22125,0.5779
+core,Decision tree,tuned,1,0.19751,0.60511
+core,Decision tree,tuned,2,0.21249,0.61096
+core,Decision tree,tuned,3,0.22291,0.58934
+core,Decision tree,tuned,4,0.25771,0.5892
+core,Decision tree,tuned,5,0.24524,0.61108
+core,Decision tree,tuned,6,0.22309,0.57624
+core,Decision tree,tuned,7,0.24347,0.67068
+core,Decision tree,tuned,8,0.2406,0.60704
+core,Decision tree,tuned,9,0.28144,0.68446
+core,Decision tree,tuned,10,0.27156,0.63155
+core,Decision tree,tuned,11,0.23961,0.61648
+core,Decision tree,tuned,12,0.25291,0.63453
+core,Random forest,tuned,1,0.21528,0.64533
+core,Random forest,tuned,2,0.24857,0.64542
+core,Random forest,tuned,3,0.24328,0.6087
+core,Random forest,tuned,4,0.29676,0.65081
+core,Random forest,tuned,5,0.28757,0.66307
+core,Random forest,tuned,6,0.23736,0.61673
+core,Random forest,tuned,7,0.28509,0.69868
+core,Random forest,tuned,8,0.26454,0.65122
+core,Random forest,tuned,9,0.32062,0.72506
+core,Random forest,tuned,10,0.33976,0.6986
+core,Random forest,tuned,11,0.28502,0.68018
+core,Random forest,tuned,12,0.29664,0.71299
+core,SVM,tuned,1,0.18311,0.56778
+core,SVM,tuned,2,0.23125,0.55421
+core,SVM,tuned,3,0.17331,0.51996
+core,SVM,tuned,4,0.25997,0.56898
+core,SVM,tuned,5,0.26807,0.5878
+core,SVM,tuned,6,0.19578,0.52653
+core,SVM,tuned,7,0.22162,0.63786
+core,SVM,tuned,8,0.18937,0.56991
+core,SVM,tuned,9,0.19994,0.53321
+core,SVM,tuned,10,0.26401,0.60903
+core,SVM,tuned,11,0.23659,0.59443
+core,SVM,tuned,12,0.22099,0.59098
+core,Gradient boosting,tuned,1,0.21861,0.63984
+core,Gradient boosting,tuned,2,0.2428,0.63932
+core,Gradient boosting,tuned,3,0.22787,0.59417
+core,Gradient boosting,tuned,4,0.2732,0.6233
+core,Gradient boosting,tuned,5,0.28253,0.66842
+core,Gradient boosting,tuned,6,0.24679,0.62601
+core,Gradient boosting,tuned,7,0.28816,0.69951
+core,Gradient boosting,tuned,8,0.25642,0.6349
+core,Gradient boosting,tuned,9,0.30953,0.72247
+core,Gradient boosting,tuned,10,0.3189,0.69227
+core,Gradient boosting,tuned,11,0.29645,0.67825
+core,Gradient boosting,tuned,12,0.29505,0.71235
+core,KNN,tuned,1,0.22069,0.65079
+core,KNN,tuned,2,0.25913,0.6515
+core,KNN,tuned,3,0.23023,0.59418
+core,KNN,tuned,4,0.31532,0.64298
+core,KNN,tuned,5,0.31942,0.67287
+core,KNN,tuned,6,0.2853,0.67621
+core,KNN,tuned,7,0.24652,0.64796
+core,KNN,tuned,8,0.23622,0.63329
+core,KNN,tuned,9,0.29575,0.69557
+core,KNN,tuned,10,0.31415,0.67442
+core,KNN,tuned,11,0.28175,0.65362
+core,KNN,tuned,12,0.30356,0.69287
+turbidity,Class share only,baseline,1,0.1426,0.5
+turbidity,Class share only,baseline,2,0.14189,0.5
+turbidity,Class share only,baseline,3,0.15043,0.5
+turbidity,Class share only,baseline,4,0.16236,0.5
+turbidity,Class share only,baseline,5,0.17919,0.5
+turbidity,Class share only,baseline,6,0.17593,0.5
+turbidity,Class share only,baseline,7,0.17414,0.5
+turbidity,Class share only,baseline,8,0.15491,0.5
+turbidity,Class share only,baseline,9,0.17043,0.5
+turbidity,Class share only,baseline,10,0.19224,0.5
+turbidity,Class share only,baseline,11,0.2139,0.5
+turbidity,Class share only,baseline,12,0.18962,0.5
+turbidity,Season only,baseline,1,0.18936,0.58034
+turbidity,Season only,baseline,2,0.18391,0.5942
+turbidity,Season only,baseline,3,0.21174,0.56426
+turbidity,Season only,baseline,4,0.22931,0.52302
+turbidity,Season only,baseline,5,0.30261,0.6099
+turbidity,Season only,baseline,6,0.24778,0.57869
+turbidity,Season only,baseline,7,0.24853,0.52253
+turbidity,Season only,baseline,8,0.18835,0.52398
+turbidity,Season only,baseline,9,0.21882,0.54183
+turbidity,Season only,baseline,10,0.19413,0.50945
+turbidity,Season only,baseline,11,0.20152,0.47353
+turbidity,Season only,baseline,12,0.19185,0.5101
+turbidity,Turbidity only,baseline,1,0.63553,0.82843
+turbidity,Turbidity only,baseline,2,0.5072,0.77681
+turbidity,Turbidity only,baseline,3,0.56105,0.79759
+turbidity,Turbidity only,baseline,4,0.5857,0.83642
+turbidity,Turbidity only,baseline,5,0.63688,0.85072
+turbidity,Turbidity only,baseline,6,0.48627,0.79577
+turbidity,Turbidity only,baseline,7,0.64822,0.82602
+turbidity,Turbidity only,baseline,8,0.63435,0.81831
+turbidity,Turbidity only,baseline,9,0.50632,0.78394
+turbidity,Turbidity only,baseline,10,0.6937,0.85423
+turbidity,Turbidity only,baseline,11,0.7058,0.82054
+turbidity,Turbidity only,baseline,12,0.58357,0.79148
+turbidity,Logistic regression,default,1,0.68537,0.85977
+turbidity,Logistic regression,default,2,0.56738,0.81604
+turbidity,Logistic regression,default,3,0.59335,0.82388
+turbidity,Logistic regression,default,4,0.60006,0.8315
+turbidity,Logistic regression,default,5,0.67494,0.88018
+turbidity,Logistic regression,default,6,0.52049,0.82784
+turbidity,Logistic regression,default,7,0.67313,0.83222
+turbidity,Logistic regression,default,8,0.65774,0.86205
+turbidity,Logistic regression,default,9,0.50639,0.79585
+turbidity,Logistic regression,default,10,0.67341,0.84961
+turbidity,Logistic regression,default,11,0.71957,0.84715
+turbidity,Logistic regression,default,12,0.57427,0.8062
+turbidity,Decision tree,default,1,0.2935,0.72988
+turbidity,Decision tree,default,2,0.2198,0.63344
+turbidity,Decision tree,default,3,0.23262,0.6285
+turbidity,Decision tree,default,4,0.26524,0.66027
+turbidity,Decision tree,default,5,0.24863,0.60915
+turbidity,Decision tree,default,6,0.26766,0.62649
+turbidity,Decision tree,default,7,0.32684,0.70338
+turbidity,Decision tree,default,8,0.25569,0.65853
+turbidity,Decision tree,default,9,0.26807,0.63937
+turbidity,Decision tree,default,10,0.30958,0.67916
+turbidity,Decision tree,default,11,0.33186,0.66077
+turbidity,Decision tree,default,12,0.31846,0.65898
+turbidity,Random forest,default,1,0.62893,0.86469
+turbidity,Random forest,default,2,0.54948,0.83641
+turbidity,Random forest,default,3,0.54104,0.79556
+turbidity,Random forest,default,4,0.55465,0.82438
+turbidity,Random forest,default,5,0.58163,0.77195
+turbidity,Random forest,default,6,0.4805,0.77344
+turbidity,Random forest,default,7,0.63642,0.81853
+turbidity,Random forest,default,8,0.61045,0.84676
+turbidity,Random forest,default,9,0.52773,0.8067
+turbidity,Random forest,default,10,0.66459,0.84789
+turbidity,Random forest,default,11,0.66198,0.81661
+turbidity,Random forest,default,12,0.56601,0.78881
+turbidity,SVM,default,1,0.65403,0.84812
+turbidity,SVM,default,2,0.54249,0.76544
+turbidity,SVM,default,3,0.57566,0.75686
+turbidity,SVM,default,4,0.58621,0.79253
+turbidity,SVM,default,5,0.62874,0.77591
+turbidity,SVM,default,6,0.47849,0.71196
+turbidity,SVM,default,7,0.64106,0.82422
+turbidity,SVM,default,8,0.63286,0.8251
+turbidity,SVM,default,9,0.50784,0.78565
+turbidity,SVM,default,10,0.616,0.79642
+turbidity,SVM,default,11,0.70183,0.79764
+turbidity,SVM,default,12,0.56101,0.75757
+turbidity,Gradient boosting,default,1,0.68121,0.86808
+turbidity,Gradient boosting,default,2,0.57816,0.8267
+turbidity,Gradient boosting,default,3,0.5591,0.77328
+turbidity,Gradient boosting,default,4,0.57477,0.82246
+turbidity,Gradient boosting,default,5,0.57562,0.7666
+turbidity,Gradient boosting,default,6,0.47843,0.77784
+turbidity,Gradient boosting,default,7,0.65095,0.82796
+turbidity,Gradient boosting,default,8,0.59595,0.84021
+turbidity,Gradient boosting,default,9,0.53761,0.81278
+turbidity,Gradient boosting,default,10,0.64289,0.83995
+turbidity,Gradient boosting,default,11,0.66696,0.82201
+turbidity,Gradient boosting,default,12,0.61098,0.81522
+turbidity,KNN,default,1,0.53189,0.81253
+turbidity,KNN,default,2,0.38856,0.7568
+turbidity,KNN,default,3,0.48487,0.77366
+turbidity,KNN,default,4,0.40082,0.75859
+turbidity,KNN,default,5,0.477,0.70371
+turbidity,KNN,default,6,0.39264,0.7129
+turbidity,KNN,default,7,0.55607,0.81377
+turbidity,KNN,default,8,0.45592,0.7653
+turbidity,KNN,default,9,0.45453,0.74235
+turbidity,KNN,default,10,0.558,0.80883
+turbidity,KNN,default,11,0.55212,0.75857
+turbidity,KNN,default,12,0.45688,0.73849
+turbidity,Logistic regression,tuned,1,0.67025,0.8531
+turbidity,Logistic regression,tuned,2,0.55546,0.80966
+turbidity,Logistic regression,tuned,3,0.59339,0.82342
+turbidity,Logistic regression,tuned,4,0.60226,0.83222
+turbidity,Logistic regression,tuned,5,0.6728,0.87849
+turbidity,Logistic regression,tuned,6,0.51973,0.82779
+turbidity,Logistic regression,tuned,7,0.67334,0.83241
+turbidity,Logistic regression,tuned,8,0.6538,0.86189
+turbidity,Logistic regression,tuned,9,0.50096,0.79468
+turbidity,Logistic regression,tuned,10,0.6737,0.84963
+turbidity,Logistic regression,tuned,11,0.71885,0.847
+turbidity,Logistic regression,tuned,12,0.57359,0.80599
+turbidity,Decision tree,tuned,1,0.6303,0.83843
+turbidity,Decision tree,tuned,2,0.51532,0.788
+turbidity,Decision tree,tuned,3,0.54688,0.80739
+turbidity,Decision tree,tuned,4,0.51395,0.79239
+turbidity,Decision tree,tuned,5,0.57256,0.79387
+turbidity,Decision tree,tuned,6,0.41053,0.69394
+turbidity,Decision tree,tuned,7,0.59733,0.81327
+turbidity,Decision tree,tuned,8,0.59532,0.82935
+turbidity,Decision tree,tuned,9,0.45619,0.76288
+turbidity,Decision tree,tuned,10,0.63943,0.82943
+turbidity,Decision tree,tuned,11,0.64815,0.80602
+turbidity,Decision tree,tuned,12,0.53717,0.76452
+turbidity,Random forest,tuned,1,0.66435,0.87229
+turbidity,Random forest,tuned,2,0.5448,0.82436
+turbidity,Random forest,tuned,3,0.59214,0.82253
+turbidity,Random forest,tuned,4,0.57843,0.84481
+turbidity,Random forest,tuned,5,0.63613,0.82924
+turbidity,Random forest,tuned,6,0.49707,0.79605
+turbidity,Random forest,tuned,7,0.67024,0.83793
+turbidity,Random forest,tuned,8,0.66716,0.86395
+turbidity,Random forest,tuned,9,0.517,0.79874
+turbidity,Random forest,tuned,10,0.68811,0.84798
+turbidity,Random forest,tuned,11,0.71904,0.84235
+turbidity,Random forest,tuned,12,0.59407,0.8099
+turbidity,SVM,tuned,1,0.66228,0.86581
+turbidity,SVM,tuned,2,0.55706,0.81796
+turbidity,SVM,tuned,3,0.59361,0.82307
+turbidity,SVM,tuned,4,0.60747,0.82201
+turbidity,SVM,tuned,5,0.61522,0.7855
+turbidity,SVM,tuned,6,0.51822,0.8163
+turbidity,SVM,tuned,7,0.64877,0.81471
+turbidity,SVM,tuned,8,0.67374,0.86687
+turbidity,SVM,tuned,9,0.50663,0.77919
+turbidity,SVM,tuned,10,0.68166,0.84684
+turbidity,SVM,tuned,11,0.69072,0.79208
+turbidity,SVM,tuned,12,0.57215,0.7805
+turbidity,Gradient boosting,tuned,1,0.6865,0.87926
+turbidity,Gradient boosting,tuned,2,0.55837,0.81198
+turbidity,Gradient boosting,tuned,3,0.56419,0.81933
+turbidity,Gradient boosting,tuned,4,0.59476,0.84732
+turbidity,Gradient boosting,tuned,5,0.61588,0.81094
+turbidity,Gradient boosting,tuned,6,0.51484,0.80324
+turbidity,Gradient boosting,tuned,7,0.64721,0.82007
+turbidity,Gradient boosting,tuned,8,0.66331,0.856
+turbidity,Gradient boosting,tuned,9,0.5264,0.7941
+turbidity,Gradient boosting,tuned,10,0.66045,0.85445
+turbidity,Gradient boosting,tuned,11,0.704,0.8432
+turbidity,Gradient boosting,tuned,12,0.5843,0.8003
+turbidity,KNN,tuned,1,0.66749,0.87622
+turbidity,KNN,tuned,2,0.56196,0.82586
+turbidity,KNN,tuned,3,0.59252,0.80204
+turbidity,KNN,tuned,4,0.58289,0.83453
+turbidity,KNN,tuned,5,0.60034,0.80756
+turbidity,KNN,tuned,6,0.51103,0.80549
+turbidity,KNN,tuned,7,0.65776,0.82722
+turbidity,KNN,tuned,8,0.66143,0.86816
+turbidity,KNN,tuned,9,0.50289,0.79288
+turbidity,KNN,tuned,10,0.66796,0.8449
+turbidity,KNN,tuned,11,0.70619,0.83428
+turbidity,KNN,tuned,12,0.57403,0.79255

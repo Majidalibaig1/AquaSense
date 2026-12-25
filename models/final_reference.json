@@ -1,0 +1,34 @@
+{
+  "means": {
+    "temperature_c": 9.476711057855515e-18,
+    "ph": -3.8749218547675885e-16,
+    "dissolved_oxygen_mgl": 2.358648085510706e-16,
+    "oxygen_percent": 2.0216983590091765e-16,
+    "conductance_uscm": 4.590940023583339e-16,
+    "turbidity_ntu": 3.369497265015294e-17,
+    "season_sin": 0.026686733191068776,
+    "season_cos": -0.017943719144919844
+  },
+  "usual_range": {
+    "temperature_c": [
+      1.1441,
+      28.8759
+    ],
+    "ph": [
+      5.9043,
+      8.52
+    ],
+    "dissolved_oxygen_mgl": [
+      1.89,
+      14.19
+    ],
+    "conductance_uscm": [
+      32.799,
+      1711.02
+    ],
+    "turbidity_ntu": [
+      0.5747,
+      153.248
+    ]
+  }
+}

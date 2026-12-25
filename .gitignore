@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# Data are re-creatable with src/download_data.py
+data/raw/
+data/processed/
+# Only the small final model is kept, so that the dashboard runs from a fresh clone
+models/*.joblib
+!models/final.joblib
+models/runs/

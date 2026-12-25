@@ -1,0 +1,19 @@
+,,samples,alert_share
+Development (held out),Up to 100,3463.0,0.222
+Development (held out),100 to 320,1868.0,0.417
+Development (held out),320 to 410,267.0,0.539
+Development (held out),410 to 600,293.0,0.662
+Development (held out),"600 to 2,000",502.0,0.799
+Development (held out),"Above 2,000",355.0,0.91
+Virginia 2025,Up to 100,711.0,0.277
+Virginia 2025,100 to 320,377.0,0.416
+Virginia 2025,320 to 410,52.0,0.558
+Virginia 2025,410 to 600,60.0,0.667
+Virginia 2025,"600 to 2,000",92.0,0.63
+Virginia 2025,"Above 2,000",79.0,0.924
+Indiana,Up to 100,2405.0,0.649
+Indiana,100 to 320,2837.0,0.743
+Indiana,320 to 410,444.0,0.797
+Indiana,410 to 600,653.0,0.766
+Indiana,"600 to 2,000",1121.0,0.831
+Indiana,"Above 2,000",589.0,0.864

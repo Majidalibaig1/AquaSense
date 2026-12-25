@@ -1,0 +1,4 @@
+date,ecoli,temperature_c,ph,dissolved_oxygen_mgl,conductance_uscm,turbidity_ntu,example
+2025-08-05,581.0,18.27,8.12,8.51,531.0,7.14,Caught (middle score)
+2025-03-17,6294.0,12.09,7.43,11.01,72.0,6.45,Missed (highest E. coli)
+2025-01-27,211.0,3.92,6.38,0.71,239.8,98.4,False alarm (highest score)

@@ -1,0 +1,13 @@
+data,group,rows,rate,recall,precision,alert_share
+Development (held out),Dec-Feb,1647,0.175,0.847,0.39,0.379
+Development (held out),Jun-Aug,1663,0.212,0.849,0.352,0.511
+Development (held out),Mar-May,1782,0.142,0.723,0.343,0.299
+Development (held out),Sep-Nov,1656,0.155,0.747,0.319,0.364
+Virginia 2025,Dec-Feb,335,0.099,0.697,0.225,0.304
+Virginia 2025,Jun-Aug,371,0.229,0.835,0.316,0.606
+Virginia 2025,Mar-May,338,0.249,0.738,0.466,0.393
+Virginia 2025,Sep-Nov,327,0.089,0.517,0.16,0.287
+Indiana,Dec-Feb,865,0.232,0.617,0.28,0.512
+Indiana,Jun-Aug,2447,0.379,0.867,0.394,0.834
+Indiana,Mar-May,2851,0.27,0.838,0.312,0.726
+Indiana,Sep-Nov,1886,0.246,0.789,0.26,0.747

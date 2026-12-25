@@ -1,0 +1,4 @@
+variant,pr_auc,brier,mean_predicted,gain,low,high,folds_won
+Chemistry rows: core + turbidity,0.683,0.111,0.211,,,,
+Chemistry rows: all chemistry,0.718,0.103,0.214,0.035,0.008,0.052,8.0
+Chemistry rows: without turbidity,0.268,0.171,0.213,-0.415,-0.455,-0.359,0.0

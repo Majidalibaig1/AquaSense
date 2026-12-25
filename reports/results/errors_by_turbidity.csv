@@ -1,0 +1,16 @@
+data,group,rows,rate,recall,precision,alert_share
+Development (held out),up to 3,2194,0.046,0.029,0.07,0.02
+Development (held out),3 to 6,1738,0.084,0.445,0.179,0.209
+Development (held out),6 to 12,1525,0.168,0.797,0.221,0.604
+Development (held out),12 to 30,846,0.343,1.0,0.346,0.991
+Development (held out),above 30,445,0.8,1.0,0.8,1.0
+Virginia 2025,up to 3,490,0.059,0.069,0.08,0.051
+Virginia 2025,3 to 6,379,0.095,0.361,0.124,0.277
+Virginia 2025,6 to 12,257,0.191,0.796,0.217,0.7
+Virginia 2025,12 to 30,165,0.327,1.0,0.329,0.994
+Virginia 2025,above 30,80,0.788,1.0,0.788,1.0
+Indiana,up to 3,980,0.221,0.083,0.261,0.07
+Indiana,3 to 6,2138,0.22,0.602,0.244,0.542
+Indiana,6 to 12,2162,0.24,0.931,0.244,0.913
+Indiana,12 to 30,1769,0.317,0.998,0.318,0.995
+Indiana,above 30,1000,0.597,1.0,0.597,1.0

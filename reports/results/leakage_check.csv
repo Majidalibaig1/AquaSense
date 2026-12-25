@@ -1,0 +1,9 @@
+features,scheme,pr_auc,roc_auc,rate
+core,New stations and new year,0.263,0.646,0.177
+core,Random rows,0.383,0.736,0.177
+core,"New stations, shared dates",0.389,0.732,0.177
+core,"Known stations, new year",0.274,0.661,0.177
+turbidity,New stations and new year,0.596,0.816,0.171
+turbidity,Random rows,0.635,0.839,0.171
+turbidity,"New stations, shared dates",0.636,0.841,0.171
+turbidity,"Known stations, new year",0.602,0.824,0.171

@@ -1,0 +1,8 @@
+model,gain,low,high,folds_won
+"Random forest, tuned",0.066,0.053,0.082,11
+"KNN, tuned",0.065,0.052,0.082,12
+"Gradient boosting, tuned",0.061,0.047,0.076,11
+"Decision tree, tuned",0.03,0.018,0.042,8
+"Logistic regression, default",0.014,0.003,0.025,9
+"Logistic regression, tuned",0.011,0.001,0.022,8
+"SVM, tuned",0.01,-0.002,0.024,6
